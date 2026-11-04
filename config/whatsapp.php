@@ -5,8 +5,8 @@ return [
         'freight_forwarding' => [
             'title_key' => 'freight_forwarding',
             'msg_key'   => 'wa_msg_freight_forwarding',
-            'phone'     => env('WA_FREIGHT_FORWARDING', '628113299943'),
-            // 'phone' => env('WA_FREIGHT_FORWARDING', '6282221190306'),
+            // 'phone'     => env('WA_FREIGHT_FORWARDING', '628113299943'),
+            'phone' => env('WA_FREIGHT_FORWARDING', '6282221190306'),
             // 'phone' => env('WA_FREIGHT_FORWARDING', '6281553602916'),
         ],
         'nvocc' => [
